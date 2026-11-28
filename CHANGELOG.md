@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-19)
+## Unreleased (2026-11-28)
 
 <section class="features">
 
@@ -150,6 +150,8 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`ba15c31`](https://github.com/stdlib-js/stdlib/commit/ba15c318b4731073a5a8964c152afdef0de8d291) - **docs:** update examples [(#16917)](https://github.com/stdlib-js/stdlib/pull/16917) _(by stdlib-bot)_
+-   [`9b19ec3`](https://github.com/stdlib-js/stdlib/commit/9b19ec31d7d5c5275671d00bb0af9379a80cbfbe) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/ztest2` [(#16837)](https://github.com/stdlib-js/stdlib/pull/16837) _(by Suryansh Seth, Athan Reines)_
 -   [`529eca9`](https://github.com/stdlib-js/stdlib/commit/529eca9a7f09b17a91dd3dd9d2638ff31d8da4f8) - **docs:** update examples [(#16704)](https://github.com/stdlib-js/stdlib/pull/16704) _(by stdlib-bot)_
 -   [`7dc3084`](https://github.com/stdlib-js/stdlib/commit/7dc3084d1f20fcef006b8bdc306e7a0b3e6ee63b) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sztest` [(#16691)](https://github.com/stdlib-js/stdlib/pull/16691) _(by Subham Mahapatra, Athan Reines)_
 -   [`4389328`](https://github.com/stdlib-js/stdlib/commit/438932838f76c3bd5a380bb137aae25a6c1d2131) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/dztest` [(#16690)](https://github.com/stdlib-js/stdlib/pull/16690) _(by Subham Mahapatra, Athan Reines)_
@@ -414,7 +416,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 24 people contributed to this release. Thank you to the following contributors:
+A total of 25 people contributed to this release. Thank you to the following contributors:
 
 -   ANKIT SINGH YADAV
 -   Aryan Sharma
@@ -436,6 +438,7 @@ A total of 24 people contributed to this release. Thank you to the following con
 -   Sachin Pangal
 -   Samarth Kolarkar
 -   Subham Mahapatra
+-   Suryansh Seth
 -   Uday Kakade
 -   Ujjwal Verma
 -   orthodox-64
