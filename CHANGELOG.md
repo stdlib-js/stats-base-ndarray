@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
@@ -150,6 +150,12 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`9f73f77`](https://github.com/stdlib-js/stdlib/commit/9f73f77689615568d485ab54bde3d088c28aa72d) - **docs:** update examples [(#16971)](https://github.com/stdlib-js/stdlib/pull/16971) _(by stdlib-bot)_
+-   [`4d917ee`](https://github.com/stdlib-js/stdlib/commit/4d917ee9dfab7cf2b80eaea17a015fad5eab7f26) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sztest2` [(#16953)](https://github.com/stdlib-js/stdlib/pull/16953) _(by Suryansh Seth)_
+-   [`13e7daf`](https://github.com/stdlib-js/stdlib/commit/13e7dafbae9ec239220721db9b76bdfd00866308) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/dstdev` [(#16957)](https://github.com/stdlib-js/stdlib/pull/16957) _(by Suryansh Seth)_
+-   [`61fde61`](https://github.com/stdlib-js/stdlib/commit/61fde61cf6ea38432509b396997fb84ae731b4fb) - **test:** clean-up and align native and non-native tests [(#16863)](https://github.com/stdlib-js/stdlib/pull/16863) _(by Ujjwal Verma)_
+-   [`ac51163`](https://github.com/stdlib-js/stdlib/commit/ac51163e2e8cf311fb0a311344574901736bd2a5) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/dztest2` [(#16891)](https://github.com/stdlib-js/stdlib/pull/16891) _(by Suryansh Seth)_
+-   [`95361a2`](https://github.com/stdlib-js/stdlib/commit/95361a2a70f706d9b154280d64031d8f59b1b8e2) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/ztest` [(#16866)](https://github.com/stdlib-js/stdlib/pull/16866) _(by Suryansh Seth, Athan Reines)_
 -   [`ba15c31`](https://github.com/stdlib-js/stdlib/commit/ba15c318b4731073a5a8964c152afdef0de8d291) - **docs:** update examples [(#16917)](https://github.com/stdlib-js/stdlib/pull/16917) _(by stdlib-bot)_
 -   [`9b19ec3`](https://github.com/stdlib-js/stdlib/commit/9b19ec31d7d5c5275671d00bb0af9379a80cbfbe) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/ztest2` [(#16837)](https://github.com/stdlib-js/stdlib/pull/16837) _(by Suryansh Seth, Athan Reines)_
 -   [`529eca9`](https://github.com/stdlib-js/stdlib/commit/529eca9a7f09b17a91dd3dd9d2638ff31d8da4f8) - **docs:** update examples [(#16704)](https://github.com/stdlib-js/stdlib/pull/16704) _(by stdlib-bot)_
