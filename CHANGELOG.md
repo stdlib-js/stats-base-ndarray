@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-11-30)
 
 <section class="features">
 
@@ -150,6 +150,9 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`45518f9`](https://github.com/stdlib-js/stdlib/commit/45518f9412d6de60ce744109d53af727428e49fb) - **docs:** update examples [(#17000)](https://github.com/stdlib-js/stdlib/pull/17000) _(by stdlib-bot)_
+-   [`033a6b3`](https://github.com/stdlib-js/stdlib/commit/033a6b37e0475fca13fac8bc1f9955273d809a37) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/stdev` [(#16978)](https://github.com/stdlib-js/stdlib/pull/16978) _(by Suryansh Seth)_
+-   [`04ed1d5`](https://github.com/stdlib-js/stdlib/commit/04ed1d58604f590cc6e19f459a03a262d60c3ce1) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sstdev` [(#16977)](https://github.com/stdlib-js/stdlib/pull/16977) _(by Suryansh Seth)_
 -   [`9f73f77`](https://github.com/stdlib-js/stdlib/commit/9f73f77689615568d485ab54bde3d088c28aa72d) - **docs:** update examples [(#16971)](https://github.com/stdlib-js/stdlib/pull/16971) _(by stdlib-bot)_
 -   [`4d917ee`](https://github.com/stdlib-js/stdlib/commit/4d917ee9dfab7cf2b80eaea17a015fad5eab7f26) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sztest2` [(#16953)](https://github.com/stdlib-js/stdlib/pull/16953) _(by Suryansh Seth)_
 -   [`13e7daf`](https://github.com/stdlib-js/stdlib/commit/13e7dafbae9ec239220721db9b76bdfd00866308) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/dstdev` [(#16957)](https://github.com/stdlib-js/stdlib/pull/16957) _(by Suryansh Seth)_
