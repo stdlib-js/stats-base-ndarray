@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-30)
+## Unreleased (2026-12-13)
 
 <section class="features">
 
@@ -150,6 +150,14 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`8b5b98f`](https://github.com/stdlib-js/stdlib/commit/8b5b98fb4750a04ec13fb37ee9c8273e60161f3b) - **docs:** update examples [(#17428)](https://github.com/stdlib-js/stdlib/pull/17428) _(by stdlib-bot)_
+-   [`9ed87af`](https://github.com/stdlib-js/stdlib/commit/9ed87af15796c7cd3c4bfbff1b725231cb3f39b7) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/covarmtk` [(#17411)](https://github.com/stdlib-js/stdlib/pull/17411) _(by yashkakkar3, Athan Reines)_
+-   [`dda853b`](https://github.com/stdlib-js/stdlib/commit/dda853b84ac2f3ade4a0273009dcf61e96e880c9) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dcovarmtk` [(#17418)](https://github.com/stdlib-js/stdlib/pull/17418) _(by yashkakkar3, Athan Reines)_
+-   [`bb785d5`](https://github.com/stdlib-js/stdlib/commit/bb785d57ab9d3e57a7cbf3eb92ad5590bea4d6d9) - **docs:** use `Float32Tensor0D` in `stats/base/ndarray/scovarmtk` [(#17421)](https://github.com/stdlib-js/stdlib/pull/17421) _(by yashkakkar3, Athan Reines)_
+-   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
+-   [`7740cb5`](https://github.com/stdlib-js/stdlib/commit/7740cb5c33f32ef6cab7bea7f5d857a5f7221cd7) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`20f6c06`](https://github.com/stdlib-js/stdlib/commit/20f6c06c8b72f4bf9ad3c3d786b7a702310c33c4) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`56b378d`](https://github.com/stdlib-js/stdlib/commit/56b378d69c11b8fda0825da726d5f363bd9974fe) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`45518f9`](https://github.com/stdlib-js/stdlib/commit/45518f9412d6de60ce744109d53af727428e49fb) - **docs:** update examples [(#17000)](https://github.com/stdlib-js/stdlib/pull/17000) _(by stdlib-bot)_
 -   [`033a6b3`](https://github.com/stdlib-js/stdlib/commit/033a6b37e0475fca13fac8bc1f9955273d809a37) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/stdev` [(#16978)](https://github.com/stdlib-js/stdlib/pull/16978) _(by Suryansh Seth)_
 -   [`04ed1d5`](https://github.com/stdlib-js/stdlib/commit/04ed1d58604f590cc6e19f459a03a262d60c3ce1) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sstdev` [(#16977)](https://github.com/stdlib-js/stdlib/pull/16977) _(by Suryansh Seth)_
@@ -425,7 +433,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 25 people contributed to this release. Thank you to the following contributors:
+A total of 26 people contributed to this release. Thank you to the following contributors:
 
 -   ANKIT SINGH YADAV
 -   Aryan Sharma
@@ -452,6 +460,7 @@ A total of 25 people contributed to this release. Thank you to the following con
 -   Ujjwal Verma
 -   orthodox-64
 -   travisBREAKS
+-   yashkakkar3
 
 </section>
 
