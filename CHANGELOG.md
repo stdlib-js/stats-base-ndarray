@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-13)
+## Unreleased (2026-12-14)
 
 <section class="features">
 
@@ -150,6 +150,10 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`cfed048`](https://github.com/stdlib-js/stdlib/commit/cfed048e19ba6241c0da6732a4eb477b76088e69) - **docs:** update example [(#17458)](https://github.com/stdlib-js/stdlib/pull/17458) _(by stdlib-bot)_
+-   [`b53a44f`](https://github.com/stdlib-js/stdlib/commit/b53a44f8c5fd53829bef086cf08fe32bbb8e6905) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dmeanstdev` [(#17430)](https://github.com/stdlib-js/stdlib/pull/17430) _(by yashkakkar3, Athan Reines)_
+-   [`3988cb8`](https://github.com/stdlib-js/stdlib/commit/3988cb824a02c532a930c6cfa898568267a3728f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`0814dde`](https://github.com/stdlib-js/stdlib/commit/0814dde581658b5ef3112f3cb16469e390d02529) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`8b5b98f`](https://github.com/stdlib-js/stdlib/commit/8b5b98fb4750a04ec13fb37ee9c8273e60161f3b) - **docs:** update examples [(#17428)](https://github.com/stdlib-js/stdlib/pull/17428) _(by stdlib-bot)_
 -   [`9ed87af`](https://github.com/stdlib-js/stdlib/commit/9ed87af15796c7cd3c4bfbff1b725231cb3f39b7) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/covarmtk` [(#17411)](https://github.com/stdlib-js/stdlib/pull/17411) _(by yashkakkar3, Athan Reines)_
 -   [`dda853b`](https://github.com/stdlib-js/stdlib/commit/dda853b84ac2f3ade4a0273009dcf61e96e880c9) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dcovarmtk` [(#17418)](https://github.com/stdlib-js/stdlib/pull/17418) _(by yashkakkar3, Athan Reines)_
