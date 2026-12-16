@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-14)
+## Unreleased (2026-12-16)
 
 <section class="features">
 
@@ -150,6 +150,8 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`6d644ac`](https://github.com/stdlib-js/stdlib/commit/6d644acedbfdc45b5fa2481d20fe86a5071e64b0) - **docs:** update example [(#17557)](https://github.com/stdlib-js/stdlib/pull/17557) _(by stdlib-bot)_
+-   [`d480237`](https://github.com/stdlib-js/stdlib/commit/d4802373f4e62746cfdd54a28a2a61dd265f074f) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dvariance` [(#17500)](https://github.com/stdlib-js/stdlib/pull/17500) _(by Divyansh joshi)_
 -   [`cfed048`](https://github.com/stdlib-js/stdlib/commit/cfed048e19ba6241c0da6732a4eb477b76088e69) - **docs:** update example [(#17458)](https://github.com/stdlib-js/stdlib/pull/17458) _(by stdlib-bot)_
 -   [`b53a44f`](https://github.com/stdlib-js/stdlib/commit/b53a44f8c5fd53829bef086cf08fe32bbb8e6905) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dmeanstdev` [(#17430)](https://github.com/stdlib-js/stdlib/pull/17430) _(by yashkakkar3, Athan Reines)_
 -   [`3988cb8`](https://github.com/stdlib-js/stdlib/commit/3988cb824a02c532a930c6cfa898568267a3728f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -437,13 +439,14 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 26 people contributed to this release. Thank you to the following contributors:
+A total of 27 people contributed to this release. Thank you to the following contributors:
 
 -   ANKIT SINGH YADAV
 -   Aryan Sharma
 -   Athan Reines
 -   Atharva Patange
 -   Bhargav Dabhade
+-   Divyansh joshi
 -   JoyBoy
 -   Kamal Singh Rautela
 -   Karan Anand
