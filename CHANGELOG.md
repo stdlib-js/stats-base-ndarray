@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-16)
+## Unreleased (2026-12-17)
 
 <section class="features">
 
@@ -150,6 +150,11 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`9b94283`](https://github.com/stdlib-js/stdlib/commit/9b9428311856850bfc0766cf7ea32caad8029599) - **docs:** update examples [(#17593)](https://github.com/stdlib-js/stdlib/pull/17593) _(by stdlib-bot)_
+-   [`2ac0794`](https://github.com/stdlib-js/stdlib/commit/2ac07942d8b40deb2ad4fcf48bb5bcfeecbb3a2a) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/nanvariance` [(#17498)](https://github.com/stdlib-js/stdlib/pull/17498) _(by yashkakkar3)_
+-   [`b8066e5`](https://github.com/stdlib-js/stdlib/commit/b8066e594cc620ea2233859da9013b87bddf1fb4) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/nanvariancech` [(#17516)](https://github.com/stdlib-js/stdlib/pull/17516) _(by yashkakkar3)_
+-   [`6b51059`](https://github.com/stdlib-js/stdlib/commit/6b510598759ed4cde9e945d34dc0ae1fac8ec780) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`c8ccac5`](https://github.com/stdlib-js/stdlib/commit/c8ccac5c8d043c245dd93959dbb098cde476a113) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`6d644ac`](https://github.com/stdlib-js/stdlib/commit/6d644acedbfdc45b5fa2481d20fe86a5071e64b0) - **docs:** update example [(#17557)](https://github.com/stdlib-js/stdlib/pull/17557) _(by stdlib-bot)_
 -   [`d480237`](https://github.com/stdlib-js/stdlib/commit/d4802373f4e62746cfdd54a28a2a61dd265f074f) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dvariance` [(#17500)](https://github.com/stdlib-js/stdlib/pull/17500) _(by Divyansh joshi)_
 -   [`cfed048`](https://github.com/stdlib-js/stdlib/commit/cfed048e19ba6241c0da6732a4eb477b76088e69) - **docs:** update example [(#17458)](https://github.com/stdlib-js/stdlib/pull/17458) _(by stdlib-bot)_
