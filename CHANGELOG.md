@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-17)
+## Unreleased (2026-12-18)
 
 <section class="features">
 
@@ -150,6 +150,16 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`b4849ab`](https://github.com/stdlib-js/stdlib/commit/b4849ab175e158863e0433600dcdd1f47ea3f3e9) - **docs:** update examples [(#17627)](https://github.com/stdlib-js/stdlib/pull/17627) _(by stdlib-bot)_
+-   [`b3a89b3`](https://github.com/stdlib-js/stdlib/commit/b3a89b34ff88ab37505ec8493de1482c872ad487) - **docs:** update `stats/base/ndarray/dnanstdev` to use `Float64Tensor0D` [(#17567)](https://github.com/stdlib-js/stdlib/pull/17567) _(by yashkakkar3)_
+-   [`fc2d8fb`](https://github.com/stdlib-js/stdlib/commit/fc2d8fbccb39b5537e18989ec9f892a9e73f3d49) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevpn` [(#17572)](https://github.com/stdlib-js/stdlib/pull/17572) _(by Kartik)_
+-   [`553f0e7`](https://github.com/stdlib-js/stdlib/commit/553f0e7b8480181330a07b3f5667484bf866eafc) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevch` [(#17571)](https://github.com/stdlib-js/stdlib/pull/17571) _(by Kartik)_
+-   [`585e556`](https://github.com/stdlib-js/stdlib/commit/585e556641d5a4aa6d4d7a7cf7b123ca6158009e) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/variancetk` [(#17570)](https://github.com/stdlib-js/stdlib/pull/17570) _(by Kartik)_
+-   [`fe52b95`](https://github.com/stdlib-js/stdlib/commit/fe52b95a42ca759f64ddddbb8ab75003741638e8) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/variancech` [(#17569)](https://github.com/stdlib-js/stdlib/pull/17569) _(by Kartik)_
+-   [`10e5684`](https://github.com/stdlib-js/stdlib/commit/10e5684d70a95a4670ff887965fcf0927df11cb0) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/variance` [(#17568)](https://github.com/stdlib-js/stdlib/pull/17568) _(by Kartik)_
+-   [`19c1bca`](https://github.com/stdlib-js/stdlib/commit/19c1bcae0df0d6cbbb1f3440f22180e2cd7dd87d) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dnanstdevch` [(#17584)](https://github.com/stdlib-js/stdlib/pull/17584) _(by yashkakkar3)_
+-   [`050d846`](https://github.com/stdlib-js/stdlib/commit/050d846cefddde24fbe3173bae849a069d4dc130) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dnanstdevpn` [(#17585)](https://github.com/stdlib-js/stdlib/pull/17585) _(by yashkakkar3)_
+-   [`cbbbcd9`](https://github.com/stdlib-js/stdlib/commit/cbbbcd95b041aaccb01ec55524fc82bee4b9e6c2) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`9b94283`](https://github.com/stdlib-js/stdlib/commit/9b9428311856850bfc0766cf7ea32caad8029599) - **docs:** update examples [(#17593)](https://github.com/stdlib-js/stdlib/pull/17593) _(by stdlib-bot)_
 -   [`2ac0794`](https://github.com/stdlib-js/stdlib/commit/2ac07942d8b40deb2ad4fcf48bb5bcfeecbb3a2a) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/nanvariance` [(#17498)](https://github.com/stdlib-js/stdlib/pull/17498) _(by yashkakkar3)_
 -   [`b8066e5`](https://github.com/stdlib-js/stdlib/commit/b8066e594cc620ea2233859da9013b87bddf1fb4) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/nanvariancech` [(#17516)](https://github.com/stdlib-js/stdlib/pull/17516) _(by yashkakkar3)_
@@ -444,7 +454,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 27 people contributed to this release. Thank you to the following contributors:
+A total of 28 people contributed to this release. Thank you to the following contributors:
 
 -   ANKIT SINGH YADAV
 -   Aryan Sharma
@@ -455,6 +465,7 @@ A total of 27 people contributed to this release. Thank you to the following con
 -   JoyBoy
 -   Kamal Singh Rautela
 -   Karan Anand
+-   Kartik
 -   Kaustubh Patange
 -   Loay Ahmed
 -   Neeraj Pathak
