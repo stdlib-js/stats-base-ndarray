@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-20)
 
 <section class="features">
 
@@ -150,6 +150,21 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`472aeca`](https://github.com/stdlib-js/stdlib/commit/472aeca15010c80c92dbee730de10bec5b670765) - **docs:** update examples [(#17711)](https://github.com/stdlib-js/stdlib/pull/17711) _(by stdlib-bot)_
+-   [`b93f369`](https://github.com/stdlib-js/stdlib/commit/b93f369b4d3495a01b181998c97522f55e207916) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevwd` [(#17598)](https://github.com/stdlib-js/stdlib/pull/17598) _(by Kartik)_
+-   [`725e2e7`](https://github.com/stdlib-js/stdlib/commit/725e2e7ddd335b97f7fd41ce4e90546371737a5d) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dstdevtk` [(#17605)](https://github.com/stdlib-js/stdlib/pull/17605) _(by Kartik)_
+-   [`6b2a104`](https://github.com/stdlib-js/stdlib/commit/6b2a104bca2770acc96419df5af064305d5a1363) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dstdevpn` [(#17604)](https://github.com/stdlib-js/stdlib/pull/17604) _(by Kartik)_
+-   [`abc733b`](https://github.com/stdlib-js/stdlib/commit/abc733baef21af3e6326f21203f20a954b4172b2) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dstdevch` [(#17603)](https://github.com/stdlib-js/stdlib/pull/17603) _(by Kartik)_
+-   [`c06c357`](https://github.com/stdlib-js/stdlib/commit/c06c357a2bf487edeb1504a9e6614f0027e97d7e) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/varianceyc` [(#17602)](https://github.com/stdlib-js/stdlib/pull/17602) _(by Kartik)_
+-   [`3d04631`](https://github.com/stdlib-js/stdlib/commit/3d04631ef1cedb9f1fc78c86606c366822d9a8bb) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/variancewd` [(#17601)](https://github.com/stdlib-js/stdlib/pull/17601) _(by Kartik)_
+-   [`cb3a064`](https://github.com/stdlib-js/stdlib/commit/cb3a064a89802dfebc3e76e27db0039ef2caf0b1) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/variancepn` [(#17600)](https://github.com/stdlib-js/stdlib/pull/17600) _(by Kartik)_
+-   [`35c6b13`](https://github.com/stdlib-js/stdlib/commit/35c6b138ab3e727ba9c1d17e6b9a89422676eec5) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevyc` [(#17599)](https://github.com/stdlib-js/stdlib/pull/17599) _(by Kartik)_
+-   [`8fe1d41`](https://github.com/stdlib-js/stdlib/commit/8fe1d41e411bde26b26bd2abaa030d3874cd8279) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevtk` [(#17597)](https://github.com/stdlib-js/stdlib/pull/17597) _(by Kartik)_
+-   [`8d4d201`](https://github.com/stdlib-js/stdlib/commit/8d4d201aa1250c87dc42402dd0acb94a037f4d4e) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/nanvariancepn` [(#17596)](https://github.com/stdlib-js/stdlib/pull/17596) _(by Kartik)_
+-   [`f9be1a7`](https://github.com/stdlib-js/stdlib/commit/f9be1a7bc4a115602e425dd7c79922bcdb5a902d) - **docs:** update Markdown equation elements [(#17653)](https://github.com/stdlib-js/stdlib/pull/17653) _(by stdlib-bot)_
+-   [`fcb2cd0`](https://github.com/stdlib-js/stdlib/commit/fcb2cd0c362b98047cdedf6710dd321847e7dabd) - **docs:** fix variance equations [(#17637)](https://github.com/stdlib-js/stdlib/pull/17637) _(by Philipp Burckhardt)_
+-   [`c6c4f61`](https://github.com/stdlib-js/stdlib/commit/c6c4f6148d42d520ee377a504dfc38669a86ceba) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`1e93479`](https://github.com/stdlib-js/stdlib/commit/1e9347953a0a5cd40ccc11505a0c31d9e87ddbff) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`b4849ab`](https://github.com/stdlib-js/stdlib/commit/b4849ab175e158863e0433600dcdd1f47ea3f3e9) - **docs:** update examples [(#17627)](https://github.com/stdlib-js/stdlib/pull/17627) _(by stdlib-bot)_
 -   [`b3a89b3`](https://github.com/stdlib-js/stdlib/commit/b3a89b34ff88ab37505ec8493de1482c872ad487) - **docs:** update `stats/base/ndarray/dnanstdev` to use `Float64Tensor0D` [(#17567)](https://github.com/stdlib-js/stdlib/pull/17567) _(by yashkakkar3)_
 -   [`fc2d8fb`](https://github.com/stdlib-js/stdlib/commit/fc2d8fbccb39b5537e18989ec9f892a9e73f3d49) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevpn` [(#17572)](https://github.com/stdlib-js/stdlib/pull/17572) _(by Kartik)_
