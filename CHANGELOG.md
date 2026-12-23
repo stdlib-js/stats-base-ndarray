@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-20)
+## Unreleased (2026-12-23)
 
 <section class="features">
 
@@ -150,6 +150,16 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`746058c`](https://github.com/stdlib-js/stdlib/commit/746058cc457665666b601f7939da42fbb4874e93) - **docs:** update examples [(#17835)](https://github.com/stdlib-js/stdlib/pull/17835) _(by stdlib-bot)_
+-   [`b2db051`](https://github.com/stdlib-js/stdlib/commit/b2db051da06f7387f55c7b29e7c33cf7f00f4260) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sstdevpn` [(#17761)](https://github.com/stdlib-js/stdlib/pull/17761) _(by Shivam Kumar)_
+-   [`c0e3152`](https://github.com/stdlib-js/stdlib/commit/c0e31523957cb843e6a59e399cf45c04eb47e9b3) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sstdevwd` [(#17763)](https://github.com/stdlib-js/stdlib/pull/17763) _(by Shivam Kumar)_
+-   [`f85a59a`](https://github.com/stdlib-js/stdlib/commit/f85a59a83b2c3d3a4e4225352bef40f99eb8a453) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/svariancepn` [(#17762)](https://github.com/stdlib-js/stdlib/pull/17762) _(by Shivam Kumar)_
+-   [`4cc42aa`](https://github.com/stdlib-js/stdlib/commit/4cc42aa94d815b45565042e49baad70ee90456f2) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`d38c653`](https://github.com/stdlib-js/stdlib/commit/d38c6539fcf111a429c93afb121b4b645d33136b) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`1ae28d1`](https://github.com/stdlib-js/stdlib/commit/1ae28d193d9308bb88d8b1f2c9e54f5475a23c12) - **docs:** fix equations _(by Athan Reines)_
+-   [`5cbef38`](https://github.com/stdlib-js/stdlib/commit/5cbef383ca93bf8cad9ed6d8897866c1415b8404) - **docs:** fix equations _(by Athan Reines)_
+-   [`d719808`](https://github.com/stdlib-js/stdlib/commit/d719808bd1d728982c7ad9f25878f9ac1d2517bf) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`fa127d7`](https://github.com/stdlib-js/stdlib/commit/fa127d71b360c3be2f9a43dbfb24fb82c213ef7c) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`472aeca`](https://github.com/stdlib-js/stdlib/commit/472aeca15010c80c92dbee730de10bec5b670765) - **docs:** update examples [(#17711)](https://github.com/stdlib-js/stdlib/pull/17711) _(by stdlib-bot)_
 -   [`b93f369`](https://github.com/stdlib-js/stdlib/commit/b93f369b4d3495a01b181998c97522f55e207916) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevwd` [(#17598)](https://github.com/stdlib-js/stdlib/pull/17598) _(by Kartik)_
 -   [`725e2e7`](https://github.com/stdlib-js/stdlib/commit/725e2e7ddd335b97f7fd41ce4e90546371737a5d) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dstdevtk` [(#17605)](https://github.com/stdlib-js/stdlib/pull/17605) _(by Kartik)_
@@ -469,7 +479,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 28 people contributed to this release. Thank you to the following contributors:
+A total of 29 people contributed to this release. Thank you to the following contributors:
 
 -   ANKIT SINGH YADAV
 -   Aryan Sharma
@@ -492,6 +502,7 @@ A total of 28 people contributed to this release. Thank you to the following con
 -   Pratik
 -   Sachin Pangal
 -   Samarth Kolarkar
+-   Shivam Kumar
 -   Subham Mahapatra
 -   Suryansh Seth
 -   Uday Kakade
