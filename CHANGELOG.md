@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-23)
+## Unreleased (2026-12-26)
 
 <section class="features">
 
@@ -150,6 +150,8 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`74573e2`](https://github.com/stdlib-js/stdlib/commit/74573e2d89b62533d86cbab7cc1821ba3b13246b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`fe5a417`](https://github.com/stdlib-js/stdlib/commit/fe5a417751d5ffb32bb5d76e53cc5130cfbd682f) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`746058c`](https://github.com/stdlib-js/stdlib/commit/746058cc457665666b601f7939da42fbb4874e93) - **docs:** update examples [(#17835)](https://github.com/stdlib-js/stdlib/pull/17835) _(by stdlib-bot)_
 -   [`b2db051`](https://github.com/stdlib-js/stdlib/commit/b2db051da06f7387f55c7b29e7c33cf7f00f4260) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sstdevpn` [(#17761)](https://github.com/stdlib-js/stdlib/pull/17761) _(by Shivam Kumar)_
 -   [`c0e3152`](https://github.com/stdlib-js/stdlib/commit/c0e31523957cb843e6a59e399cf45c04eb47e9b3) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/sstdevwd` [(#17763)](https://github.com/stdlib-js/stdlib/pull/17763) _(by Shivam Kumar)_
