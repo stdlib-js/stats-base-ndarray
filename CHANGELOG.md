@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-26)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
@@ -150,6 +150,18 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`6f28f25`](https://github.com/stdlib-js/stdlib/commit/6f28f25e8c6f99f298a6cd5737ab49503635e86e) - **docs:** update examples [(#18046)](https://github.com/stdlib-js/stdlib/pull/18046) _(by stdlib-bot)_
+-   [`f7f8f79`](https://github.com/stdlib-js/stdlib/commit/f7f8f79bbc31eacf2f8b713bccf173cc408a0756) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/svariancetk` [(#17907)](https://github.com/stdlib-js/stdlib/pull/17907) _(by Aditya Dwivedi)_
+-   [`95b2a39`](https://github.com/stdlib-js/stdlib/commit/95b2a392188eb322f1665d70e9e4326ad0d4d4d8) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/svarianceyc` [(#17880)](https://github.com/stdlib-js/stdlib/pull/17880) _(by Aftab Alam)_
+-   [`ad40cad`](https://github.com/stdlib-js/stdlib/commit/ad40cadc9787f4bac4b4fdee52f39ce9959f7c68) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dvariancewd` [(#17876)](https://github.com/stdlib-js/stdlib/pull/17876) _(by Kartik)_
+-   [`27b3e02`](https://github.com/stdlib-js/stdlib/commit/27b3e02a58b04d9f1d8485ca033069c2753437cd) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dvarianceyc` [(#17877)](https://github.com/stdlib-js/stdlib/pull/17877) _(by Kartik)_
+-   [`20ca843`](https://github.com/stdlib-js/stdlib/commit/20ca843656d9e7f1674a3e2633e8979ba91572c1) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dvariancepn` [(#17874)](https://github.com/stdlib-js/stdlib/pull/17874) _(by Kartik)_
+-   [`61aaf57`](https://github.com/stdlib-js/stdlib/commit/61aaf5701b128a56705fde093dfb242a2d7de9cd) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dstdevyc` [(#17872)](https://github.com/stdlib-js/stdlib/pull/17872) _(by Kartik)_
+-   [`de3ed41`](https://github.com/stdlib-js/stdlib/commit/de3ed41cf0522ee5957d855590c35b8d9c6fcd58) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dvariancetk` [(#17875)](https://github.com/stdlib-js/stdlib/pull/17875) _(by Kartik)_
+-   [`2774193`](https://github.com/stdlib-js/stdlib/commit/2774193779f0a8e532e0bb583935e4e39db8d733) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dvariancech` [(#17873)](https://github.com/stdlib-js/stdlib/pull/17873) _(by Kartik)_
+-   [`b59842a`](https://github.com/stdlib-js/stdlib/commit/b59842a614e5a733ba064ebe6476fc1d7d22356d) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dstdevwd` [(#17871)](https://github.com/stdlib-js/stdlib/pull/17871) _(by Kartik)_
+-   [`9c43d5e`](https://github.com/stdlib-js/stdlib/commit/9c43d5e74a353bebbac6fb0a8c0fe6fcc5a55b52) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dnanvariance` [(#17870)](https://github.com/stdlib-js/stdlib/pull/17870) _(by Kartik)_
+-   [`c616476`](https://github.com/stdlib-js/stdlib/commit/c616476e9d119c63950e87297527ec04cfa0d9bf) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`74573e2`](https://github.com/stdlib-js/stdlib/commit/74573e2d89b62533d86cbab7cc1821ba3b13246b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`fe5a417`](https://github.com/stdlib-js/stdlib/commit/fe5a417751d5ffb32bb5d76e53cc5130cfbd682f) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`746058c`](https://github.com/stdlib-js/stdlib/commit/746058cc457665666b601f7939da42fbb4874e93) - **docs:** update examples [(#17835)](https://github.com/stdlib-js/stdlib/pull/17835) _(by stdlib-bot)_
@@ -481,9 +493,11 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 29 people contributed to this release. Thank you to the following contributors:
+A total of 31 people contributed to this release. Thank you to the following contributors:
 
 -   ANKIT SINGH YADAV
+-   Aditya Dwivedi
+-   Aftab Alam
 -   Aryan Sharma
 -   Athan Reines
 -   Atharva Patange
